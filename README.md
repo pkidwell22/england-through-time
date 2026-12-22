@@ -60,6 +60,6 @@ and `docs/RECORD.md`.
 
 ## Licence
 
-The code is released under the MIT + NO CLAUDE License (MITNC-1.0, see `LICENSE`). Third-party assets and data keep their own licences and
+The code is released under the MIT + NO CLAUDE License (MITNC-1.0, see `LICENSE.md`). Third-party assets and data keep their own licences and
 credits, listed in `docs/ASSETS.md` and `docs/SOURCES.md`: Poly Haven models and textures (CC0), Environment Agency
 LIDAR (Open Government Licence), and OpenStreetMap data (ODbL).

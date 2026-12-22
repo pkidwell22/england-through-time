@@ -1,7 +1,7 @@
 {
   "name": "england-through-time",
   "version": "0.1.0",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "SEE LICENSE IN LICENSE.md",
   "private": true,
   "scripts": {
     "dev": "next dev --hostname 127.0.0.1 --port 4310",
